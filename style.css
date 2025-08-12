@@ -1,0 +1,69 @@
+.text1 {
+    font-family: "Playwrite VN Guides", cursive;
+}
+.text2 {
+     font-family: "Dancing Script", cursive;
+}
+.div1 {
+    background-color: yellow;
+}
+.p1 {
+    background-color: aqua;
+}
+h1 {
+    background-color: coral;
+}
+.span1 {
+    background-color: bisque;
+}
+.a1 {
+    background-color: cornflowerblue;
+}
+strong {
+    background-color: crimson;
+}
+table {
+    width: 400px;
+    height: 200px;
+    border: 2px inset red;
+    margin: 30px;
+}
+tr, th {
+    border: 1px solid blue;
+}
+tr {
+    background-color: yellow;
+}
+.js {
+    width: 150px;
+}
+.red{
+    width: 60px;
+    height: 60px;
+    background-color: blueviolet;
+    margin: 20px;
+    border: 2px solid red;
+}
+.green {
+    width: 60px;
+    height: 60px;
+    background-color: yellow;
+    margin: 20px;
+    border: 1px solid red;
+    border-radius: 50%;
+}
+#aruna {
+    background-color: aqua;
+    width: 60px;
+    height: 60px;
+}
+#ahmed {
+    background-color: coral;
+    width: 100px;
+    height: 100px;
+}
+#akylai {
+    background-color: darksalmon;
+    width: 100px;
+    height: 100px;
+}
